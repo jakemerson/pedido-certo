@@ -2,7 +2,9 @@
 
 O profissional monta um cardápio, compartilha um link e recebe o pedido preenchido pelo WhatsApp. O cliente escolhe as opções no próprio navegador.
 
-**Status** ⚡ MVP disponível para testes locais. Aplicação gratuita e estática com React, TypeScript, Vite, Tailwind e Lucide.
+**Status** 🚀 Lançado na Semana 10 do Desafio 12x12. Aplicação gratuita e estática com React, TypeScript, Vite, Tailwind e Lucide.
+
+[Abrir o Pedido Certo](https://jakemerson.github.io/desafio-12x12/pedido-certo/)
 
 ## Rodar localmente
 
